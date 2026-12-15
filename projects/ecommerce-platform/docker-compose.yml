@@ -57,11 +57,24 @@ services:
       postgres: {condition: service_healthy}
       service-registry: {condition: service_started}
     ports: ["8083:8083"]
+  order-service:
+    build:
+      context: .
+      dockerfile: order-service/Dockerfile
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/order_db
+      SPRING_DATASOURCE_USERNAME: orders
+      SPRING_DATASOURCE_PASSWORD: orders
+      EUREKA_CLIENT_SERVICEURL_DEFAULTZONE: http://service-registry:8761/eureka/
+    depends_on:
+      postgres: {condition: service_healthy}
+      service-registry: {condition: service_started}
+    ports: ["8084:8084"]
   api-gateway:
     build:
       context: .
       dockerfile: api-gateway/Dockerfile
-    depends_on: [service-registry, catalog-service, customer-service, inventory-service]
+    depends_on: [service-registry, catalog-service, customer-service, inventory-service, order-service]
     ports: ["8080:8080"]
 volumes:
   postgres_data:

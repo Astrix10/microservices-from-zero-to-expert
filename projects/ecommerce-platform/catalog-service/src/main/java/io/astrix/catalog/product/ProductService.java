@@ -12,6 +12,8 @@ public class ProductService {
     public ProductService(ProductRepository repository) { this.repository=repository; }
     /** Returns all catalogue products. */
     public List<ProductResponse> findAll() { return repository.findAll().stream().map(ProductResponse::from).toList(); }
+    /** Finds a product by its stock-keeping unit. */
+    public ProductResponse findBySku(String sku) { return repository.findBySku(sku).map(ProductResponse::from).orElseThrow(() -> new ProductNotFoundException(-1L)); }
     /** Returns one product or throws when the identifier is unknown. */
     public ProductResponse findById(Long id) { return repository.findById(id).map(ProductResponse::from).orElseThrow(() -> new ProductNotFoundException(id)); }
     /** Creates a product while enforcing the SKU uniqueness rule. */

@@ -13,6 +13,7 @@ First implementation slice of the 32-chapter microservices curriculum.
 - `catalog-service`: validated product create/read API backed by PostgreSQL
 - `customer-service`: customer registration and lookup with unique email enforcement
 - `inventory-service`: stock initialization, lookup and transactional stock reservation with optimistic locking
+- `order-service`: validates customer and product, reserves stock, then persists an order
 
 ## Run
 Requires JDK 21+, Maven 3.9+ and Docker Compose.

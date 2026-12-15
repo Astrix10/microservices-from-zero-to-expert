@@ -16,6 +16,10 @@ spring:
               uri: lb://customer-service
               predicates:
                 - Path=/api/customers/**
+            - id: order-service
+              uri: lb://order-service
+              predicates:
+                - Path=/api/orders/**
             - id: inventory-service
               uri: lb://inventory-service
               predicates:
