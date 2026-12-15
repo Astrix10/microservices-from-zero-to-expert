@@ -39,6 +39,12 @@ Versions will be pinned in each hands-on project so examples remain reproducible
 
 ### Level 1 — Foundations
 
+4. [Microservice Architecture Principles](chapters/04-microservice-architecture-principles/README.md)
+5. [RESTful Service Design](chapters/05-restful-service-design/README.md)
+6. [API Gateway](chapters/06-api-gateway/README.md)
+7. [Service Discovery](chapters/07-service-discovery/README.md)
+8. [Centralized Configuration](chapters/08-centralized-configuration/README.md)
+
 1. [Microservices Fundamentals](chapters/01-microservices-fundamentals/README.md)
 2. Monoliths and Microservices
 3. Domain-Driven Service Boundaries
@@ -49,6 +55,16 @@ Versions will be pinned in each hands-on project so examples remain reproducible
 8. Centralized Configuration
 
 ### Level 2 — Communication and Data
+
+9. [Synchronous Inter-Service Communication](chapters/09-synchronous-inter-service-communication/README.md)
+10. [Asynchronous Messaging](chapters/10-asynchronous-messaging/README.md)
+11. [Apache Kafka](chapters/11-apache-kafka/README.md)
+12. [RabbitMQ](chapters/12-rabbitmq/README.md)
+13. [Database per Service](chapters/13-database-per-service/README.md)
+14. [Distributed Transactions](chapters/14-distributed-transactions/README.md)
+15. [Saga Pattern](chapters/15-saga-pattern/README.md)
+16. [Transactional Outbox and Inbox](chapters/16-transactional-outbox-inbox/README.md)
+17. [CQRS and Event-Driven Architecture](chapters/17-cqrs-event-driven-architecture/README.md)
 
 9. Synchronous Inter-Service Communication
 10. Asynchronous Messaging
@@ -62,6 +78,15 @@ Versions will be pinned in each hands-on project so examples remain reproducible
 
 ### Level 3 — Resilience, Security and Operations
 
+18. [Timeouts, Retries and Circuit Breakers](chapters/18-timeouts-retries-circuit-breakers/README.md)
+19. [Bulkheads, Rate Limiting and Load Shedding](chapters/19-bulkheads-rate-limiting-load-shedding/README.md)
+20. [Idempotency and Duplicate Message Handling](chapters/20-idempotency-duplicate-message-handling/README.md)
+21. [Microservices Security](chapters/21-microservices-security/README.md)
+22. [OAuth 2.0 and JWT](chapters/22-oauth2-jwt/README.md)
+23. [Distributed Tracing and Observability](chapters/23-distributed-tracing-observability/README.md)
+24. [Docker and Container Design](chapters/24-docker-container-design/README.md)
+25. [Kubernetes and Deployment Strategies](chapters/25-kubernetes-deployment-strategies/README.md)
+
 18. Timeouts, Retries and Circuit Breakers
 19. Bulkheads, Rate Limiting and Load Shedding
 20. Idempotency and Duplicate Message Handling
@@ -72,6 +97,14 @@ Versions will be pinned in each hands-on project so examples remain reproducible
 25. Kubernetes and Deployment Strategies
 
 ### Level 4 — Advanced Distributed Systems
+
+26. [Consistency, Availability and Partition Tolerance](chapters/26-consistency-availability-partition-tolerance/README.md)
+27. [Ordering, Delivery Semantics and Replay](chapters/27-ordering-delivery-semantics-replay/README.md)
+28. [Caching and Data Synchronization](chapters/28-caching-data-synchronization/README.md)
+29. [Scalability and Performance Engineering](chapters/29-scalability-performance-engineering/README.md)
+30. [Multi-Region Architecture and Disaster Recovery](chapters/30-multi-region-disaster-recovery/README.md)
+31. [Service Mesh and Platform Engineering](chapters/31-service-mesh-platform-engineering/README.md)
+32. [Production Architecture and Engineering Trade-offs](chapters/32-production-architecture-engineering-tradeoffs/README.md)
 
 26. Consistency, Availability and Partition Tolerance
 27. Ordering, Delivery Semantics and Replay
@@ -136,10 +169,10 @@ A chapter may adapt this layout where a directory would otherwise be empty or ar
 - [x] Chapter 01 — Microservices Fundamentals
 - [x] Chapter 02 — Monoliths vs Microservices
 - [x] Chapter 03 — Domain-Driven Service Boundaries
-- [ ] Chapters 04–08 — Foundations
-- [ ] Chapters 09–17 — Communication and Data
-- [ ] Chapters 18–25 — Resilience, Security and Operations
-- [ ] Chapters 26–32 — Advanced Distributed Systems
+- [x] Chapters 04–08 — Foundations (chapter guides committed)
+- [x] Chapters 09–17 — Communication and Data (chapter guides committed)
+- [x] Chapters 18–25 — Resilience, Security and Operations (chapter guides committed)
+- [x] Chapters 26–32 — Advanced Distributed Systems (chapter guides committed)
 - [ ] End-to-end projects and production deployment
 
 ## How to study
