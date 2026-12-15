@@ -1,0 +1,30 @@
+name: E-commerce platform build
+
+on:
+  push:
+    paths:
+      - "projects/ecommerce-platform/**"
+      - ".github/workflows/ecommerce-platform.yml"
+  pull_request:
+    paths:
+      - "projects/ecommerce-platform/**"
+      - ".github/workflows/ecommerce-platform.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+      - name: Verify Maven reactor
+        working-directory: projects/ecommerce-platform
+        run: mvn --batch-mode --no-transfer-progress clean verify
