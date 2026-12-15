@@ -133,8 +133,10 @@ A chapter may adapt this layout where a directory would otherwise be empty or ar
 ## Progress
 
 - [x] Repository foundation and curriculum
-- [ ] Chapter 01 — Microservices Fundamentals
-- [ ] Chapters 02–08 — Foundations
+- [x] Chapter 01 — Microservices Fundamentals
+- [x] Chapter 02 — Monoliths vs Microservices
+- [x] Chapter 03 — Domain-Driven Service Boundaries
+- [ ] Chapters 04–08 — Foundations
 - [ ] Chapters 09–17 — Communication and Data
 - [ ] Chapters 18–25 — Resilience, Security and Operations
 - [ ] Chapters 26–32 — Advanced Distributed Systems
