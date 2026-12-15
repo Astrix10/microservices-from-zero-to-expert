@@ -196,3 +196,8 @@ This repository focuses on **microservices engineering and implementation**. Kee
 ---
 
 Maintained as a hands-on engineering reference for continuous learning and interview preparation.
+
+
+## Runnable implementation projects
+
+- [E-commerce Microservices Platform](projects/ecommerce-platform/README.md) — first runnable slice: Eureka discovery, API Gateway and PostgreSQL-backed Catalog service.

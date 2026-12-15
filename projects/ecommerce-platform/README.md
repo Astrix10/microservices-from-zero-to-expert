@@ -3,7 +3,7 @@
 First implementation slice of the 32-chapter microservices curriculum.
 
 ## Stack
-- Java 21, Spring Boot 4.2.0, Spring Cloud 2025.1.0
+- Java 21, Spring Boot 4.2.0, Spring Cloud 2026.0.0
 - Maven multi-module build, Eureka, Spring Cloud Gateway
 - PostgreSQL 17, Docker Compose
 

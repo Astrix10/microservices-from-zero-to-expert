@@ -14,10 +14,14 @@ services:
       timeout: 3s
       retries: 20
   service-registry:
-    build: ./service-registry
+    build:
+      context: .
+      dockerfile: service-registry/Dockerfile
     ports: ["8761:8761"]
   catalog-service:
-    build: ./catalog-service
+    build:
+      context: .
+      dockerfile: catalog-service/Dockerfile
     environment:
       SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/catalog_db
       SPRING_DATASOURCE_USERNAME: catalog
@@ -28,7 +32,9 @@ services:
       service-registry: {condition: service_started}
     ports: ["8081:8081"]
   api-gateway:
-    build: ./api-gateway
+    build:
+      context: .
+      dockerfile: api-gateway/Dockerfile
     depends_on: [service-registry, catalog-service]
     ports: ["8080:8080"]
 volumes:
